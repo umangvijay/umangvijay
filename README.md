@@ -1,10 +1,3 @@
-## Hi there 👋
-
-
-**umangvijay/umangvijay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 # Hi there, I'm Umang Vijay 👋
 
 ## 🚀 AI/ML Developer | Agentic AI | Generative AI
@@ -32,14 +25,14 @@ and real-world artificial intelligence applications.
 
 ## 📂 Featured Projects
 
-| Project | Domain |
+| Project | What it does |
 |---|---|
-| [AgenticOS](https://github.com/umangvijay/AgenticOS-Google-DEVPOST) | Agentic AI |
-| [ASTRAEA](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU) | Artificial Intelligence |
-| [Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon) | AI and Education |
-| [AI Doctor](https://github.com/umangvijay/Ai-Doctor) | Healthcare AI |
-| [AI Chess](https://github.com/umangvijay/Ai-Chess-Checker) | AI and Gaming |
-| [Pokemon Simulation](https://github.com/umangvijay/Pokemon-Challange-Simulation) | Python Simulation |
+| [AgenticOS](https://github.com/umangvijay/AgenticOS-Google-DEVPOST) | Plans multistep workflows and builds missing MCP integrations. [Devpost](https://devpost.com/software/agentos-e0wuf1) |
+| [ASTRAEA](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU) | Tracks agent runs and supports approval, recovery and live event streaming. |
+| [Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon) | Explains code in Hinglish and retrieves relevant passages from PDFs. |
+| [AI Doctor](https://github.com/umangvijay/Ai-Doctor) | Explores report analysis and patient history with FastAPI and Streamlit. |
+| [AI Chess](https://github.com/umangvijay/Ai-Chess-Checker) | Plays chess and checkers using minimax search with alpha-beta pruning. |
+| [Pokemon Simulation](https://github.com/umangvijay/Pokemon-Challange-Simulation) | Explores Pokémon TCG card data and helps players assemble decks. |
 
 ## 🎯 Areas of Interest
 
@@ -51,12 +44,6 @@ and real-world artificial intelligence applications.
 - Retrieval-Augmented Generation
 - AI Automation
 - Software Development
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=umangvijay&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=umangvijay&layout=compact&theme=tokyonight)
 
 ## 🌐 Connect With Me
 
