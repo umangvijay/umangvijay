@@ -25,14 +25,16 @@ and real-world artificial intelligence applications.
 
 ## 📂 Featured Projects
 
-| Project | What it does |
-|---|---|
-| [AgenticOS](https://github.com/umangvijay/AgenticOS-Google-DEVPOST) | Plans multistep workflows and builds missing MCP integrations. [Devpost](https://devpost.com/software/agentos-e0wuf1) |
-| [ASTRAEA](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU) | Tracks agent runs and supports approval, recovery and live event streaming. |
-| [Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon) | Explains code in Hinglish and retrieves relevant passages from PDFs. |
-| [AI Doctor](https://github.com/umangvijay/Ai-Doctor) | Explores report analysis and patient history with FastAPI and Streamlit. |
-| [AI Chess](https://github.com/umangvijay/Ai-Chess-Checker) | Plays chess and checkers using minimax search with alpha-beta pruning. |
-| [Pokemon Simulation](https://github.com/umangvijay/Pokemon-Challange-Simulation) | Explores Pokémon TCG card data and helps players assemble decks. |
+[Explore six interactive demos](https://umangvijay.github.io/ml-Projects/showcase/) · No sign-in or API keys required.
+
+| Project | What it does | Browser demo |
+|---|---|---|
+| [AgenticOS](https://github.com/umangvijay/AgenticOS-Google-DEVPOST) | Plans multistep workflows and builds missing MCP integrations. [Devpost](https://devpost.com/software/agentos-e0wuf1) | [Try it](https://umangvijay.github.io/ml-Projects/showcase/agentos/) |
+| [ASTRAEA](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU) | Tracks agent runs and supports approval, recovery and live event streaming. | [Try it](https://umangvijay.github.io/ml-Projects/showcase/astraea/) |
+| [Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon) | Explains code in Hinglish and retrieves relevant passages from PDFs. | [Try it](https://umangvijay.github.io/ml-Projects/showcase/code-sarthi/) |
+| [AI Doctor](https://github.com/umangvijay/Ai-Doctor) | Explores report analysis and patient history with FastAPI and Streamlit. | [Try it](https://umangvijay.github.io/ml-Projects/showcase/ai-doctor/) |
+| [AI Chess](https://github.com/umangvijay/Ai-Chess-Checker) | Plays chess and checkers using minimax search with alpha-beta pruning. | [Try it](https://umangvijay.github.io/ml-Projects/showcase/minimax/) |
+| [Pokemon Simulation](https://github.com/umangvijay/Pokemon-Challange-Simulation) | Explores Pokémon TCG card data and helps players assemble decks. | [Try it](https://umangvijay.github.io/ml-Projects/showcase/card-explorer/) |
 
 ## 🎯 Areas of Interest
 
