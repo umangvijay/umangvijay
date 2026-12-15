@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="236" viewBox="0 0 1120 236" role="img" aria-labelledby="title desc">
+<title id="title">Umang Vijay</title>
+<desc id="desc">AI and data engineering. Two parallel tasks converge at an evaluation step.</desc>
+<defs>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#8eb3d3" opacity=".26"/></pattern>
+  <linearGradient id="ink"><stop stop-color="#0c1b30"/><stop offset="1" stop-color="#132e45"/></linearGradient>
+</defs>
+<rect width="1120" height="236" rx="20" fill="url(#ink)"/>
+<rect x="545" width="575" height="236" rx="20" fill="url(#grid)"/>
+<g font-family="system-ui, sans-serif">
+  <text x="48" y="105" fill="#f7fbff" font-weight="700" font-size="69" letter-spacing="-2">Umang Vijay</text>
+  <text x="52" y="165" fill="#82ebd4" font-size="31" font-weight="500">AI &amp; data engineering</text>
+</g>
+<g fill="none" stroke-linejoin="round" stroke-width="4">
+  <path d="M615 118H670C710 118 695 60 738 60H850C892 60 878 118 920 118H1026" stroke="#77e7d1"/>
+  <path d="M670 118C710 118 695 176 738 176H850C892 176 878 118 920 118" stroke="#82adee"/>
+  <circle cx="619" cy="118" r="16" stroke="#77e7d1" fill="#102538"/>
+  <rect x="754" y="34" width="80" height="52" rx="12" stroke="#77e7d1" fill="#163c46"/>
+  <rect x="754" y="150" width="80" height="52" rx="12" stroke="#82adee" fill="#193554"/>
+  <path d="M774 55H814M774 66H798" stroke="#77e7d1"/>
+  <path d="M780 188V174M794 188V164M808 188V170" stroke="#82adee"/>
+  <circle cx="1014" cy="118" r="36" stroke="#77e7d1" fill="#163c46"/>
+  <path d="M998 118L1010 130L1031 105" stroke="#a6f9dc" stroke-linecap="round"/>
+</g></svg>
