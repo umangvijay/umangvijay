@@ -43,10 +43,6 @@ Python, SQL and TypeScript · FastAPI and MCP tools · FAISS retrieval and ranki
 
 GitHub’s [contribution graph](https://github.com/umangvijay#year-list-container) showed 213 contributions over the preceding year. The current and longest streaks in that window were both two days.
 
-### GitHub achievements
-
-[Pull Shark](https://github.com/umangvijay?achievement=pull-shark&tab=achievements) · [YOLO](https://github.com/umangvijay?achievement=yolo&tab=achievements)
-
 ### Open-source work
 
 In my own projects I [tested MCP startup and credential handling](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost/pull/2) and [fixed a deadlock in the AgentOS status check](https://github.com/umangvijay/AgentOS-an-Automation-tool/pull/1). [Security notes](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost/blob/main/SECURITY.md) · [M8ven assessment history](https://m8ven.ai/mcp/umangvijay/agenticos-google-devpost/history)
