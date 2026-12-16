@@ -1,10 +1,45 @@
 # Umang Vijay
 
-**AI/ML engineer · Agent workflows, MCP and data engineering**
+**AI engineering · Python development · Data engineering**
 
-I build Python services that help agents plan work, call tools and recover from interruptions. I also write small experiments to measure what a retrieval system gets right when the same document appears twice.
+I build software for AI agents that need to stop, ask for approval and pick up where they left off. I also study how search results shape the answers people get from language models.
 
-[Portfolio](https://umangvijay.github.io/ml-Projects/showcase/) · [LinkedIn](https://www.linkedin.com/in/umangvijay/) · [Devpost](https://devpost.com/umangvijay35) · [Try the retrieval lab](https://umangvijay.github.io/ml-Projects/showcase/#lab)
+[Portfolio](https://umangvijay.github.io/ml-Projects/showcase/) · [LinkedIn](https://www.linkedin.com/in/umangvijay/) · [Devpost](https://devpost.com/umangvijay35) · [Engineering notes](https://umangvijay.github.io/ml-Projects/showcase/#journal)
+
+## Featured projects
+
+### [SANDTABLE](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost)
+
+How do you turn a goal into a sequence of tool calls? SANDTABLE breaks a workflow into tasks, tracks their dependencies and schedules work across agents using the Model Context Protocol (MCP).
+
+[Try the scheduling simulation](https://umangvijay.github.io/ml-Projects/showcase/agentos/) · [Developer guide](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost#readme) · [M8ven listing](https://m8ven.ai/mcp/umangvijay/agenticos-google-devpost)
+
+### [ASTRAEA](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU)
+
+What happens when a workflow pauses halfway through? ASTRAEA records events so you can inspect a run, review a pending decision and resume execution.
+
+[Explore the approval simulation](https://umangvijay.github.io/ml-Projects/showcase/astraea/) · [Developer guide](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU#readme)
+
+### More open-source projects
+
+| Project | What you can try |
+| --- | --- |
+| **[VeyRune](https://github.com/umangvijay/VeyRune)** | Follow a stream of run events and see when a tool call gets a retry. |
+| **[ANIMA](https://github.com/umangvijay/ANIMA-Formally-Ai-Doctor)** | [Explore a synthetic report](https://umangvijay.github.io/ml-Projects/showcase/ai-doctor/) and compare results in a local history. |
+| **[Health Report Intelligence API](https://github.com/umangvijay/Health-Report-Intelligence-API-using-RAG)** | Extract fields from a sample report and retrieve passages for follow-up questions. |
+| **[Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon)** | [Search a PDF](https://umangvijay.github.io/ml-Projects/showcase/code-sarthi/) for passages that help explain code in Hindi and English. |
+
+The simulations run in your browser. Please use synthetic data with the report prototypes.
+
+## Engineering work
+
+I [fixed a deadlock in the AgentOS status check](https://github.com/umangvijay/AgentOS-an-Automation-tool/pull/1) and built an [offline retrieval evaluator](https://github.com/umangvijay/ml-Projects/tree/main/tools/retrieval-check) for my open-source projects.
+
+I built [AgentOS](https://devpost.com/software/agentos-e0wuf1), now SANDTABLE, for a Google hackathon and [Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon) for the AI for Bharat hackathon.
+
+- **Agentic AI and backend development** — Python, FastAPI, MCP, event streams and workflow recovery
+- **Machine learning and retrieval** — retrieval-augmented generation, FAISS, ranking and recall evaluation
+- **Data engineering and tooling** — SQL, document processing, TypeScript, Git and GitHub Actions
 
 ## Professional certifications
 
@@ -18,43 +53,10 @@ I build Python services that help agents plan work, call tools and recover from 
 
 [Microsoft Learn credentials](https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certifications?tab=credentials-tab) · Individual Learn records may require sign-in.
 
-## Selected projects
+## Research and experiments
 
-| Source & stack | What you can explore |
-| --- | --- |
-| **[SANDTABLE](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost)**<br>Python · FastAPI · MCP | Turn a goal into dependent tasks and schedule tool calls across agents. [Docs](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost#readme) · [Simulation](https://umangvijay.github.io/ml-Projects/showcase/agentos/) |
-| **[ASTRAEA](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU)**<br>Python · TypeScript · SQL | Follow a run through approvals, replay events and resume interrupted work. [Docs](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU#readme) · [Simulation](https://umangvijay.github.io/ml-Projects/showcase/astraea/) |
-| **[VeyRune](https://github.com/umangvijay/VeyRune)**<br>Python · FastAPI | Stream run events and see how a failed tool earns a retry. [Docs](https://github.com/umangvijay/VeyRune#readme) · [Recovery tests](https://github.com/umangvijay/VeyRune/pull/1) |
-| **[ANIMA](https://github.com/umangvijay/ANIMA-Formally-Ai-Doctor)**<br>Python · Streamlit | Explore a synthetic report and revisit earlier results in a local history. [Docs](https://github.com/umangvijay/ANIMA-Formally-Ai-Doctor#readme) · [Simulation](https://umangvijay.github.io/ml-Projects/showcase/ai-doctor/) |
-| **[Health Report Intelligence API](https://github.com/umangvijay/Health-Report-Intelligence-API-using-RAG)**<br>FastAPI · RAG | Extract report fields and retrieve passages for follow-up questions. [Docs](https://github.com/umangvijay/Health-Report-Intelligence-API-using-RAG#readme) · [Session tests](https://github.com/umangvijay/Health-Report-Intelligence-API-using-RAG/pull/1) |
-| **[Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon)**<br>Python · FAISS | Find relevant PDF passages for code explanations in Hindi and English. [Docs](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon#readme) · [Simulation](https://umangvijay.github.io/ml-Projects/showcase/code-sarthi/) |
+[Does a duplicate search result improve recall?](https://umangvijay.github.io/ml-Projects/showcase/#lab) Rearrange the top three results in the retrieval lab and see how many distinct sources you found.
 
-The simulations run in your browser. Use synthetic data for the report prototypes.
-
-## Technical skills
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="28" height="28"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="28" height="28"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="28" height="28"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="28" height="28"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="28" height="28"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="28" height="28">
-
-Python, SQL and TypeScript · FastAPI and MCP tools · FAISS retrieval and ranking evaluation · GitHub Actions
-
-## GitHub activity
-
-**15 Dec 2026** · [27 original public repositories](https://github.com/umangvijay?tab=repositories) · 3 stars received · [12 merged public PRs](https://github.com/search?q=is%3Apr+author%3Aumangvijay+is%3Amerged+is%3Apublic&type=pullrequests) · Python leads in 17 repositories.
-
-GitHub’s [contribution graph](https://github.com/umangvijay#year-list-container) showed 213 contributions over the preceding year. The current and longest streaks in that window were both two days.
-
-### Open-source work
-
-In my own projects I [tested MCP startup and credential handling](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost/pull/2) and [fixed a deadlock in the AgentOS status check](https://github.com/umangvijay/AgentOS-an-Automation-tool/pull/1). [Security notes](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost/blob/main/SECURITY.md) · [M8ven assessment history](https://m8ven.ai/mcp/umangvijay/agenticos-google-devpost/history)
-
-### Hackathons
-
-I built [AgentOS, now SANDTABLE](https://devpost.com/software/agentos-e0wuf1) for a Google hackathon and [Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon) for AI for Bharat.
-
-## Research and engineering notes
-
-- [Do repeated results improve recall?](https://umangvijay.github.io/ml-Projects/showcase/#lab) Rearrange the top three results, then run the [offline Python evaluator](https://github.com/umangvijay/ml-Projects/tree/main/tools/retrieval-check).
-- [Why a daily schedule can move by an hour](https://umangvijay.github.io/ml-Projects/showcase/#journal) · [816 time zone comparisons](https://github.com/umangvijay/ml-Projects/pull/1)
-- [When a valid SQL query earns partial credit](https://umangvijay.github.io/ml-Projects/showcase/#journal) · [Nine regression tests](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU/pull/1)
+I also write about [why a daily schedule can shift by an hour and how to score a partially correct SQL query](https://umangvijay.github.io/ml-Projects/showcase/#journal).
 
 [Developer guides](https://umangvijay.github.io/ml-Projects/showcase/#docs) · [Chess and checkers](https://umangvijay.github.io/ml-Projects/showcase/minimax/) · [Card explorer](https://umangvijay.github.io/ml-Projects/showcase/card-explorer/)
