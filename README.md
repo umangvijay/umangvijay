@@ -43,15 +43,52 @@ I built [AgentOS](https://devpost.com/software/agentos-e0wuf1), now SANDTABLE, f
 
 ## Professional certifications
 
-| Badge | Credential | Earned |
-| :---: | --- | --- |
-| [<img src="https://images.credly.com/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="42" alt="Google Cloud · Generative AI Leader Certification">](https://www.credly.com/badges/43ba59d2-6ca8-444d-9648-1cf0db3f3140) | [Google Cloud · Generative AI Leader Certification](https://www.credly.com/badges/43ba59d2-6ca8-444d-9648-1cf0db3f3140) | 13 Jun 2026 |
-| [<img src="https://images.credly.com/size/680x680/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" width="42" alt="Google Cloud · Associate Cloud Engineer Certification">](https://www.credly.com/badges/ff7f4987-b52e-46d0-a56c-436039389c31) | [Google Cloud · Associate Cloud Engineer Certification](https://www.credly.com/badges/ff7f4987-b52e-46d0-a56c-436039389c31) | 7 Aug 2026 |
-| [<img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="42" alt="Microsoft Certified: Fabric Data Engineer Associate">](https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab) | [Microsoft Certified: Fabric Data Engineer Associate](https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab) | 5 Jul 2026 |
-| [<img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="42" alt="Microsoft Certified: SQL AI Developer Associate">](https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/developing-ai-enabled-database-solutions?tab=credentials-tab) | [Microsoft Certified: SQL AI Developer Associate](https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/developing-ai-enabled-database-solutions?tab=credentials-tab) | 9 Sep 2026 |
-| [<img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="42" alt="Microsoft Certified: Fabric Analytics Engineer Associate">](https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/fabric-analytics-engineer-associate?tab=credentials-tab) | [Microsoft Certified: Fabric Analytics Engineer Associate](https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/fabric-analytics-engineer-associate?tab=credentials-tab) | 11 Dec 2026 |
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="360">
+      <a href="https://www.credly.com/badges/43ba59d2-6ca8-444d-9648-1cf0db3f3140">
+        <img src="https://images.credly.com/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="160" alt="Google Cloud · Generative AI Leader Certification"><br>
+        <strong>Generative AI Leader</strong>
+      </a><br>
+      <sub>Google Cloud</sub>
+    </td>
+    <td align="center" valign="top" width="360">
+      <a href="https://www.credly.com/badges/ff7f4987-b52e-46d0-a56c-436039389c31">
+        <img src="https://images.credly.com/size/680x680/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" width="160" alt="Google Cloud · Associate Cloud Engineer Certification"><br>
+        <strong>Associate Cloud Engineer</strong>
+      </a><br>
+      <sub>Google Cloud</sub>
+    </td>
+  </tr>
+</table>
 
-[Microsoft Learn credentials](https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certifications?tab=credentials-tab) · Individual Learn records may require sign-in.
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="240">
+      <a href="https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab">
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="136" alt="Microsoft Certified: Fabric Data Engineer Associate"><br>
+        <strong>Fabric Data Engineer Associate</strong>
+      </a><br>
+      <sub>Microsoft Certified</sub>
+    </td>
+    <td align="center" valign="top" width="240">
+      <a href="https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/developing-ai-enabled-database-solutions?tab=credentials-tab">
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="136" alt="Microsoft Certified: SQL AI Developer Associate"><br>
+        <strong>SQL AI Developer Associate</strong>
+      </a><br>
+      <sub>Microsoft Certified</sub>
+    </td>
+    <td align="center" valign="top" width="240">
+      <a href="https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/fabric-analytics-engineer-associate?tab=credentials-tab">
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="136" alt="Microsoft Certified: Fabric Analytics Engineer Associate"><br>
+        <strong>Fabric Analytics Engineer Associate</strong>
+      </a><br>
+      <sub>Microsoft Certified</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub><a href="https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certifications?tab=credentials-tab">Microsoft Learn credentials</a> · Individual records may require sign-in.</sub></p>
 
 ## Research and experiments
 
