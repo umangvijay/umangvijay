@@ -12,22 +12,22 @@ I build software for AI agents that need to stop, ask for approval and pick up w
 
 How do you turn a goal into a sequence of tool calls? SANDTABLE breaks a workflow into tasks, tracks their dependencies and schedules work across agents using the Model Context Protocol (MCP).
 
-[Try the scheduling simulation](https://umangvijay.github.io/ml-Projects/showcase/agentos/) · [Developer guide](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost#readme) · [M8ven listing](https://m8ven.ai/mcp/umangvijay/agenticos-google-devpost)
+[Compare time zones in the scheduler](https://umangvijay.github.io/ml-Projects/showcase/agentos/) · [Developer guide](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost#readme) · [M8ven listing](https://m8ven.ai/mcp/umangvijay/agenticos-google-devpost)
 
 ### [ASTRAEA](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU)
 
 What happens when a workflow pauses halfway through? ASTRAEA records events so you can inspect a run, review a pending decision and resume execution.
 
-[Explore the approval simulation](https://umangvijay.github.io/ml-Projects/showcase/astraea/) · [Developer guide](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU#readme)
+[Compare SQL training rewards](https://umangvijay.github.io/ml-Projects/showcase/astraea/) · [Developer guide](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU#readme)
 
 ### More open-source projects
 
 | Project | What you can try |
 | --- | --- |
 | **[VeyRune](https://github.com/umangvijay/VeyRune)** | Follow a stream of run events and see when a tool call gets a retry. |
-| **[ANIMA](https://github.com/umangvijay/ANIMA-Formally-Ai-Doctor)** | [Explore a synthetic report](https://umangvijay.github.io/ml-Projects/showcase/ai-doctor/) and compare results in a local history. |
+| **[ANIMA](https://github.com/umangvijay/ANIMA-Formally-Ai-Doctor)** | [Explore a synthetic report](https://umangvijay.github.io/ml-Projects/showcase/ai-doctor/) with invented markers, then use the local app for report history. |
 | **[Health Report Intelligence API](https://github.com/umangvijay/Health-Report-Intelligence-API-using-RAG)** | Extract fields from a sample report and retrieve passages for follow-up questions. |
-| **[Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon)** | [Search a PDF](https://umangvijay.github.io/ml-Projects/showcase/code-sarthi/) for passages that help explain code in Hindi and English. |
+| **[Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon)** | [Step through a Python loop](https://umangvijay.github.io/ml-Projects/showcase/code-sarthi/) in English or Hinglish. The full app also supports PDF retrieval. |
 
 The simulations run in your browser. Please use synthetic data with the report prototypes.
 
