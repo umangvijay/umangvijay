@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" role="img" aria-labelledby="title desc">
+<title id="title">notes</title><desc id="desc"></desc>
+<style>
+.px{animation:build 1s ease-out backwards}@keyframes build{from{opacity:.6}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<path fill="#ff9474" class="px" style="animation-delay:0ms" d="M0 0h5v5h-5Z"/>
+<path fill="#ff9474" class="px" style="animation-delay:90ms" d="M6 0h5v5h-5Z"/>
+<path fill="#ff9474" class="px" style="animation-delay:180ms" d="M12 0h5v5h-5Z"/>
+<path fill="#ff9474" class="px" style="animation-delay:270ms" d="M18 0h5v5h-5Z"/>
+<path fill="#ff9474" class="px" style="animation-delay:360ms" d="M24 0h5v5h-5Z"/>
+<path fill="#fc674d" class="px" style="animation-delay:140ms" d="M0 12h5v5h-5Z"/>
+<path fill="#fc674d" class="px" style="animation-delay:230ms" d="M6 12h5v5h-5Z"/>
+<path fill="#fc674d" class="px" style="animation-delay:320ms" d="M12 12h5v5h-5Z"/>
+<path fill="#fc674d" class="px" style="animation-delay:410ms" d="M18 12h5v5h-5Z"/>
+<path fill="#cc382c" class="px" style="animation-delay:280ms" d="M0 24h5v5h-5Z"/>
+<path fill="#cc382c" class="px" style="animation-delay:370ms" d="M6 24h5v5h-5Z"/>
+<path fill="#cc382c" class="px" style="animation-delay:460ms" d="M12 24h5v5h-5Z"/>
+<path fill="#cc382c" class="px" style="animation-delay:550ms" d="M18 24h5v5h-5Z"/>
+<path fill="#cc382c" class="px" style="animation-delay:640ms" d="M24 24h5v5h-5Z"/>
+</svg>

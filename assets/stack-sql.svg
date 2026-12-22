@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="86" viewBox="0 0 92 86" role="img" aria-labelledby="title desc">
+<title id="title">SQL</title><desc id="desc"></desc>
+<style>
+.bg{fill:#f6f8fa;stroke:#d1d9e0}.fg{fill:#161d27}.secondary{fill:#3c4859}.label{fill:#a6342b}.muted{fill:#e0e5ec}.tile{fill:#bd3e2f}@media(prefers-color-scheme:dark){.bg{fill:#11171f;stroke:#303842}.fg{fill:#f7f9fc}.secondary{fill:#c3cbd5}.label{fill:#ff957f}.muted{fill:#2b3540}.tile{fill:#ff755d}}.logo{animation:up .65s ease-out 220ms backwards}@keyframes up{from{opacity:.6;transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0.5" y="0.5" width="91" height="85" rx="10" fill="#ffffff" class="bg"/><g transform="translate(24 9)"><g class="logo"><path d="M5 10V33A17 8 0 0 0 39 33V10" fill="#2775bb"/><ellipse cx="22" cy="10" rx="17" ry="7" fill="#6cb8f6"/><path d="M5 17C5 27 39 27 39 17M5 26C5 36 39 36 39 26" stroke="#aad8ff" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g></g><text x="46" y="75" font-size="14" fill="#17202b" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" class="fg" text-anchor="middle">SQL</text>
+</svg>

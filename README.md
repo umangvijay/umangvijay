@@ -1,60 +1,70 @@
-# Umang Vijay
+<a href="https://umangvijay.github.io/ml-Projects/showcase/"><img src="./assets/umang.svg" width="100%" alt="Umang Vijay · AI and Machine Learning Engineer · Jaipur, India"></a>
 
-**AI engineering · Python development · Data engineering**
+<p align="center">
+  <strong><a href="https://umangvijay.github.io/ml-Projects/showcase/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/umangvijay/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://devpost.com/umangvijay35">Devpost</a></strong>
+</p>
 
-I build software for AI agents that need to stop, ask for approval and pick up where they left off. I also study how search results shape the answers people get from language models.
+I build **Python tools for AI agents** that can pause for human approval and pick up where they left off. I also test how well search systems find the sources a language model needs.
 
-[Portfolio](https://umangvijay.github.io/ml-Projects/showcase/) · [LinkedIn](https://www.linkedin.com/in/umangvijay/) · [Devpost](https://devpost.com/umangvijay35) · [Engineering notes](https://umangvijay.github.io/ml-Projects/showcase/#journal)
+## <img src="./assets/work.svg" width="18" alt=""> Selected projects
 
-## Featured projects
+<p align="center">
+  <a href="https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost"><img src="./assets/sandtable.svg" width="382" alt="SANDTABLE · Schedule dependent tasks and connect agents to tools with MCP"></a>
+  <a href="https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU"><img src="./assets/astraea.svg" width="382" alt="ASTRAEA · Inspect, approve and resume agent workflows"></a>
+  <a href="https://github.com/umangvijay/ml-Projects/tree/main/tools/retrieval-check"><img src="./assets/retrieval.svg" width="382" alt="Retrieval Check · Compare search rankings offline with Python and SQLite"></a>
+  <a href="https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon"><img src="./assets/sarthi.svg" width="382" alt="Code Sarthi · Learn Python in English and Hinglish"></a>
+</p>
 
-### [SANDTABLE](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost)
+**Try a demo** &nbsp; [Schedule across time zones](https://umangvijay.github.io/ml-Projects/showcase/agentos/) · [Compare SQL rewards](https://umangvijay.github.io/ml-Projects/showcase/astraea/) · [Trace a Python loop](https://umangvijay.github.io/ml-Projects/showcase/code-sarthi/)
 
-How do you turn a goal into a sequence of tool calls? SANDTABLE breaks a workflow into tasks, tracks their dependencies and schedules work across agents using the Model Context Protocol (MCP).
+<details>
+<summary>More projects and hackathons</summary>
 
-[Compare time zones in the scheduler](https://umangvijay.github.io/ml-Projects/showcase/agentos/) · [Developer guide](https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost#readme) · [M8ven listing](https://m8ven.ai/mcp/umangvijay/agenticos-google-devpost)
+- [VeyRune](https://github.com/umangvijay/VeyRune#quick-start) lets you simulate a service failure and watch the first retry without waiting for a real outage.
+- [ANIMA](https://github.com/umangvijay/ANIMA-Formally-Ai-Doctor) compares values in a [synthetic report](https://umangvijay.github.io/ml-Projects/showcase/ai-doctor/). The [Health Report Intelligence API](https://github.com/umangvijay/Health-Report-Intelligence-API-using-RAG) returns the passages behind an answer. Both prototypes are for synthetic data only.
+- I built [AgentOS](https://devpost.com/software/agentos-e0wuf1), now SANDTABLE, for a Google hackathon and [Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon) for the AI for Bharat hackathon.
 
-### [ASTRAEA](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU)
+[Developer guides](https://umangvijay.github.io/ml-Projects/showcase/#docs) · [Chess and checkers](https://umangvijay.github.io/ml-Projects/showcase/minimax/) · [Card explorer](https://umangvijay.github.io/ml-Projects/showcase/card-explorer/)
 
-What happens when a workflow pauses halfway through? ASTRAEA records events so you can inspect a run, review a pending decision and resume execution.
+</details>
 
-[Compare SQL training rewards](https://umangvijay.github.io/ml-Projects/showcase/astraea/) · [Developer guide](https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU#readme)
+## <img src="./assets/tools.svg" width="18" alt=""> Tools I use
 
-### More open-source projects
+<p align="center">
+  <img width="88" src="./assets/stack-python.svg" alt="Python">
+  <img width="88" src="./assets/stack-fastapi.svg" alt="FastAPI">
+  <img width="88" src="./assets/stack-sql.svg" alt="SQL">
+  <img width="88" src="./assets/stack-typescript.svg" alt="TypeScript">
+  <img width="88" src="./assets/stack-react.svg" alt="React">
+  <img width="88" src="./assets/stack-nextjs.svg" alt="Next.js">
+  <img width="88" src="./assets/stack-git.svg" alt="Git">
+  <img width="88" src="./assets/stack-cloudrun.svg" alt="Cloud Run">
+</p>
 
-| Project | What you can try |
-| --- | --- |
-| **[VeyRune](https://github.com/umangvijay/VeyRune)** | Follow a stream of run events and see when a tool call gets a retry. |
-| **[ANIMA](https://github.com/umangvijay/ANIMA-Formally-Ai-Doctor)** | [Explore a synthetic report](https://umangvijay.github.io/ml-Projects/showcase/ai-doctor/) with invented markers, then use the local app for report history. |
-| **[Health Report Intelligence API](https://github.com/umangvijay/Health-Report-Intelligence-API-using-RAG)** | Extract fields from a sample report and retrieve passages for follow-up questions. |
-| **[Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon)** | [Step through a Python loop](https://umangvijay.github.io/ml-Projects/showcase/code-sarthi/) in English or Hinglish. The full app also supports PDF retrieval. |
+## <img src="./assets/notes.svg" width="18" alt=""> Engineering notes
 
-The simulations run in your browser. Please use synthetic data with the report prototypes.
+**What does a duplicate search result cost?** My [offline evaluator](https://github.com/umangvijay/ml-Projects/tree/main/tools/retrieval-check) counts each relevant source once. Replacing the second copy of A with B doubles recall. The first useful result still ranks second, so reciprocal rank stays at 0.5.
 
-## Engineering work
+<a href="https://umangvijay.github.io/ml-Projects/showcase/#lab"><picture><source media="(max-width: 740px)" srcset="./assets/ranking-mobile.svg"><img src="./assets/ranking.svg" width="100%" alt="Expected sources A and B. Changing C, A, A to C, A, B raises recall at three from 50% to 100%. Reciprocal rank stays at 0.5."></picture></a>
 
-I [fixed a deadlock in the AgentOS status check](https://github.com/umangvijay/AgentOS-an-Automation-tool/pull/1) and built an [offline retrieval evaluator](https://github.com/umangvijay/ml-Projects/tree/main/tools/retrieval-check) for my open-source projects.
+[Try the retrieval lab](https://umangvijay.github.io/ml-Projects/showcase/#lab) · [Scoring code](https://github.com/umangvijay/ml-Projects/blob/main/tools/retrieval-check/retrieval_check.py) · [More notes](https://umangvijay.github.io/ml-Projects/showcase/#journal)
 
-I built [AgentOS](https://devpost.com/software/agentos-e0wuf1), now SANDTABLE, for a Google hackathon and [Code Sarthi](https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon) for the AI for Bharat hackathon.
+**Why did a status check hang?** AgentOS tried to acquire a lock it already held. I [fixed the deadlock and added a regression test](https://github.com/umangvijay/AgentOS-an-Automation-tool/pull/1) that fails if the check takes too long.
 
-- **Agentic AI and backend development** — Python, FastAPI, MCP, event streams and workflow recovery
-- **Machine learning and retrieval** — retrieval-augmented generation, FAISS, ranking and recall evaluation
-- **Data engineering and tooling** — SQL, document processing, TypeScript, Git and GitHub Actions
-
-## Professional certifications
+## <img src="./assets/credentials.svg" width="18" alt=""> Professional certifications
 
 <table align="center">
   <tr>
-    <td align="center" valign="top" width="360">
+    <td align="center" valign="top" width="387">
       <a href="https://www.credly.com/badges/43ba59d2-6ca8-444d-9648-1cf0db3f3140">
-        <img src="https://images.credly.com/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="160" alt="Google Cloud · Generative AI Leader Certification"><br>
+        <img src="https://images.credly.com/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" width="104" alt="Google Cloud · Generative AI Leader Certification"><br>
         <strong>Generative AI Leader</strong>
       </a><br>
       <sub>Google Cloud</sub>
     </td>
-    <td align="center" valign="top" width="360">
+    <td align="center" valign="top" width="387">
       <a href="https://www.credly.com/badges/ff7f4987-b52e-46d0-a56c-436039389c31">
-        <img src="https://images.credly.com/size/680x680/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" width="160" alt="Google Cloud · Associate Cloud Engineer Certification"><br>
+        <img src="https://images.credly.com/size/680x680/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" width="104" alt="Google Cloud · Associate Cloud Engineer Certification"><br>
         <strong>Associate Cloud Engineer</strong>
       </a><br>
       <sub>Google Cloud</sub>
@@ -64,23 +74,23 @@ I built [AgentOS](https://devpost.com/software/agentos-e0wuf1), now SANDTABLE, f
 
 <table align="center">
   <tr>
-    <td align="center" valign="top" width="240">
+    <td align="center" valign="top" width="258">
       <a href="https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab">
-        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="136" alt="Microsoft Certified: Fabric Data Engineer Associate"><br>
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="86" alt="Microsoft Certified: Fabric Data Engineer Associate"><br>
         <strong>Fabric Data Engineer Associate</strong>
       </a><br>
       <sub>Microsoft Certified</sub>
     </td>
-    <td align="center" valign="top" width="240">
+    <td align="center" valign="top" width="258">
       <a href="https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/developing-ai-enabled-database-solutions?tab=credentials-tab">
-        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="136" alt="Microsoft Certified: SQL AI Developer Associate"><br>
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="86" alt="Microsoft Certified: SQL AI Developer Associate"><br>
         <strong>SQL AI Developer Associate</strong>
       </a><br>
       <sub>Microsoft Certified</sub>
     </td>
-    <td align="center" valign="top" width="240">
+    <td align="center" valign="top" width="258">
       <a href="https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certification/fabric-analytics-engineer-associate?tab=credentials-tab">
-        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="136" alt="Microsoft Certified: Fabric Analytics Engineer Associate"><br>
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="86" alt="Microsoft Certified: Fabric Analytics Engineer Associate"><br>
         <strong>Fabric Analytics Engineer Associate</strong>
       </a><br>
       <sub>Microsoft Certified</sub>
@@ -89,11 +99,3 @@ I built [AgentOS](https://devpost.com/software/agentos-e0wuf1), now SANDTABLE, f
 </table>
 
 <p align="center"><sub><a href="https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certifications?tab=credentials-tab">Microsoft Learn credentials</a> · Individual records may require sign-in.</sub></p>
-
-## Research and experiments
-
-[Does a duplicate search result improve recall?](https://umangvijay.github.io/ml-Projects/showcase/#lab) Rearrange the top three results in the retrieval lab and see how many distinct sources you found.
-
-I also write about [why a daily schedule can shift by an hour and how to score a partially correct SQL query](https://umangvijay.github.io/ml-Projects/showcase/#journal).
-
-[Developer guides](https://umangvijay.github.io/ml-Projects/showcase/#docs) · [Chess and checkers](https://umangvijay.github.io/ml-Projects/showcase/minimax/) · [Card explorer](https://umangvijay.github.io/ml-Projects/showcase/card-explorer/)
