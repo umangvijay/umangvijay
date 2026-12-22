@@ -34,9 +34,7 @@ I build **Python tools for AI agents** that can pause for human approval and pic
   <img width="88" src="./assets/stack-python.svg" alt="Python">
   <img width="88" src="./assets/stack-fastapi.svg" alt="FastAPI">
   <img width="88" src="./assets/stack-sql.svg" alt="SQL">
-  <img width="88" src="./assets/stack-typescript.svg" alt="TypeScript">
   <img width="88" src="./assets/stack-react.svg" alt="React">
-  <img width="88" src="./assets/stack-nextjs.svg" alt="Next.js">
   <img width="88" src="./assets/stack-git.svg" alt="Git">
   <img width="88" src="./assets/stack-cloudrun.svg" alt="Cloud Run">
 </p>
