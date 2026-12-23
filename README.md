@@ -1,10 +1,41 @@
-<a href="https://umangvijay.github.io/ml-Projects/showcase/"><img src="./assets/umang.svg" width="100%" alt="Umang Vijay · AI and Machine Learning Engineer · Jaipur, India"></a>
+<a href="https://umangvijay.github.io/umangvijay/#portrait"><img src="./assets/umang.svg" width="100%" alt="Umang Vijay · AI and Machine Learning Engineer · Jaipur, India"></a>
 
 <p align="center">
   <strong><a href="https://umangvijay.github.io/ml-Projects/showcase/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/umangvijay/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://devpost.com/umangvijay35">Devpost</a></strong>
 </p>
 
 I build **Python tools for AI agents** that can pause for human approval and pick up where they left off. I also test how well search systems find the sources a language model needs.
+
+<p>
+  <img src="./assets/cube.svg" width="14" alt=""> &nbsp;<a href="https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost/commit/882fedcdcd9587a004bca39ee42306f623485589"><code>882fedc</code></a> &nbsp;Tested skipped and repeated hours in scheduled agent runs.<br>
+  <img src="./assets/cube.svg" width="14" alt=""> &nbsp;<a href="https://github.com/umangvijay/ml-Projects/commit/8d0faea3e11350709313be1ebe944883eabf20a1"><code>8d0faea</code></a> &nbsp;Built an offline lab for comparing search rankings.<br>
+  <img src="./assets/cube.svg" width="14" alt=""> &nbsp;<a href="https://github.com/umangvijay/AgentOS-an-Automation-tool/commit/bd950778074a66eb3afb4877e93c6cf0d16b8808"><code>bd95077</code></a> &nbsp;Fixed a deadlock in the AgentOS status check.
+</p>
+
+## <img src="./assets/tools.svg" width="18" alt=""> Tools I use
+
+<p align="center">
+  <img width="88" src="./assets/stack-python.svg" alt="Python">
+  <img width="88" src="./assets/stack-fastapi.svg" alt="FastAPI">
+  <img width="88" src="./assets/stack-sql.svg" alt="SQL">
+  <img width="88" src="./assets/stack-react.svg" alt="React">
+  <img width="88" src="./assets/stack-git.svg" alt="Git">
+  <img width="88" src="./assets/stack-cloudrun.svg" alt="Cloud Run">
+</p>
+
+## <img src="./assets/cube.svg" width="19" alt=""> GitHub in 3D
+
+<p align="center">
+  <a href="https://umangvijay.github.io/umangvijay/#stats"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/stats.svg" width="382" alt="GitHub stats for public repositories, stars, forks and followers"></a>
+  <a href="https://umangvijay.github.io/umangvijay/#languages"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/languages.svg" width="382" alt="Most used languages by bytes of code in my public repositories, excluding forks and this profile"></a>
+</p>
+
+<a href="https://umangvijay.github.io/umangvijay/#activity"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/compact.svg"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/calendar.svg" width="100%" alt="My GitHub contribution history, active days and best streak. Each column represents one day."></picture></a>
+
+<p align="center">
+  <strong><a href="https://umangvijay.github.io/umangvijay/">Rotate and download the 3D models ↗</a></strong><br>
+  <sub>Public GitHub data · Refreshes every six hours · Languages measured by code size</sub>
+</p>
 
 ## <img src="./assets/work.svg" width="18" alt=""> Selected projects
 
@@ -27,17 +58,6 @@ I build **Python tools for AI agents** that can pause for human approval and pic
 [Developer guides](https://umangvijay.github.io/ml-Projects/showcase/#docs) · [Chess and checkers](https://umangvijay.github.io/ml-Projects/showcase/minimax/) · [Card explorer](https://umangvijay.github.io/ml-Projects/showcase/card-explorer/)
 
 </details>
-
-## <img src="./assets/tools.svg" width="18" alt=""> Tools I use
-
-<p align="center">
-  <img width="88" src="./assets/stack-python.svg" alt="Python">
-  <img width="88" src="./assets/stack-fastapi.svg" alt="FastAPI">
-  <img width="88" src="./assets/stack-sql.svg" alt="SQL">
-  <img width="88" src="./assets/stack-react.svg" alt="React">
-  <img width="88" src="./assets/stack-git.svg" alt="Git">
-  <img width="88" src="./assets/stack-cloudrun.svg" alt="Cloud Run">
-</p>
 
 ## <img src="./assets/notes.svg" width="18" alt=""> Engineering notes
 
@@ -97,3 +117,5 @@ I build **Python tools for AI agents** that can pause for human approval and pic
 </table>
 
 <p align="center"><sub><a href="https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certifications?tab=credentials-tab">Microsoft Learn credentials</a> · Individual records may require sign-in.</sub></p>
+
+<a href="https://github.com/umangvijay?tab=repositories"><img src="./assets/footer.svg" width="100%" alt="Explore all my repositories"></a>
