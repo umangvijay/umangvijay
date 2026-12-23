@@ -1,6 +1,6 @@
-<a href="https://umang-vijay-3d.vercel.app/"><picture><source media="(max-width: 680px)" srcset="./assets/umang-small.svg"><img src="./assets/umang.svg" width="100%" alt="3D portfolio of Umang Vijay · AI and machine learning engineer in Jaipur, India"></picture></a>
+<a href="https://umang-vijay-gallery.vercel.app/github/#studio"><img src="./assets/umang-studio-3d.gif" width="100%" alt="Umang Vijay · AI and ML engineer. Open the interactive 3D studio to explore my GitHub activity, languages and projects."></a>
 
-<p align="center"><strong><a href="https://umang-vijay-3d.vercel.app/">Developer studio ↗</a></strong> &nbsp; · &nbsp; <a href="https://umang-vijay-island.vercel.app/">Island journey ↗</a> &nbsp; · &nbsp; <a href="https://umang-vijay-gallery.vercel.app/">Walkable gallery ↗</a></p>
+<p align="center"><strong><a href="https://umang-vijay-gallery.vercel.app/">Enter my 3D portfolio ↗</a></strong> &nbsp; · &nbsp; <a href="https://umang-vijay-gallery.vercel.app/github/#activity">Contribution map ↗</a> &nbsp; · &nbsp; <a href="https://umang-vijay-3d.vercel.app/">Developer studio ↗</a> &nbsp; · &nbsp; <a href="https://umang-vijay-island.vercel.app/">Island journey ↗</a></p>
 
 <picture><source media="(max-width: 680px)" srcset="./assets/about-small.svg"><img src="./assets/about.svg" width="100%" alt="I build Python tools for reviewing and resuming AI agent runs, evaluate search quality, and hold Google Cloud and Microsoft certifications."></picture>
 
@@ -65,19 +65,19 @@
 <p align="center"><sub><a href="https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certifications?tab=credentials-tab">Microsoft Learn credentials</a> · Individual records may require sign-in.</sub></p>
 
 <p align="center">
-  <a href="https://umangvijay.github.io/umangvijay/#stats"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/stats.svg" width="382" alt="GitHub stats for public repositories, stars, forks and followers"></a>
-  <a href="https://umangvijay.github.io/umangvijay/#languages"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/languages.svg" width="382" alt="Most used languages by bytes of code in my public repositories, excluding forks and this profile"></a>
+  <a href="https://umang-vijay-gallery.vercel.app/github/#stats"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/stats.svg" width="382" alt="GitHub stats for public repositories, stars, forks and followers"></a>
+  <a href="https://umang-vijay-gallery.vercel.app/github/#languages"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/languages.svg" width="382" alt="Most used languages by bytes of code in my public repositories, excluding forks and this profile"></a>
 </p>
 
-<a href="https://umangvijay.github.io/umangvijay/#activity"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/compact.svg"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/calendar.svg" width="100%" alt="GitHub contribution history, total contributions and active days."></picture></a>
+<a href="https://umang-vijay-gallery.vercel.app/github/#activity"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/compact.svg"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/calendar.svg" width="100%" alt="GitHub contribution history, total contributions and active days."></picture></a>
 
-<p align="center"><a href="https://umangvijay.github.io/umangvijay/">Rotate my GitHub stats, languages and activity ↗</a></p>
+<p align="center"><a href="https://umang-vijay-gallery.vercel.app/github/#activity">3D contributions ↗</a> &nbsp; · &nbsp; <a href="https://umang-vijay-gallery.vercel.app/github/#languages">Languages ↗</a> &nbsp; · &nbsp; <a href="https://umang-vijay-gallery.vercel.app/github/#portrait">Animated avatar ↗</a></p>
 
 <img src="./assets/work.svg" width="344" alt="Projects">
 
 <p align="center">
-  <a href="https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost"><img src="./assets/sandtable.svg" width="382" alt="SANDTABLE · Schedule dependent tasks and connect agents to tools with MCP"></a>
-  <a href="https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU"><img src="./assets/astraea.svg" width="382" alt="ASTRAEA · Inspect, approve and resume agent workflows"></a>
+  <a href="https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost"><img src="./assets/sandtable-3d.gif" width="382" alt="SANDTABLE · Schedule dependent tasks and connect agents to tools with MCP"></a>
+  <a href="https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU"><img src="./assets/astraea-3d.gif" width="382" alt="ASTRAEA · Inspect, approve and resume agent workflows"></a>
   <a href="https://github.com/umangvijay/ml-Projects/tree/main/tools/retrieval-check"><img src="./assets/retrieval.svg" width="382" alt="Retrieval Check · Compare search rankings offline with Python and SQLite"></a>
   <a href="https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon"><img src="./assets/sarthi.svg" width="382" alt="Code Sarthi · Learn Python in English and Hinglish"></a>
 </p>
