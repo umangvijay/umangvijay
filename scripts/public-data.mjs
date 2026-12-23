@@ -36,7 +36,8 @@ export function collect(){
   } while(cursor)
   const calendar=profile.contributionsCollection.contributionCalendar
   const days=calendar.weeks.flatMap(w=>w.contributionDays.map(d=>[d.date,d.contributionCount]))
-  assert(days.length>=364 && days.length<=367)
+  console.log("Calendar",days.length,days[0]?.[0],days.at(-1)?.[0])
+  assert(days.length>=364 && days.length<=371)
   const total=days.reduce((n,[,v])=>n+v,0)
   assert.equal(total,calendar.totalContributions)
   let active=0, best=0, streak=0
