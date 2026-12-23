@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f4ef">
+<title>Umang Vijay — AI &amp; ML Engineer</title>
+<meta name="description" content="Explore Umang Vijay’s AI engineering projects, try a retrieval experiment and follow an agent workflow. Based in Jaipur, India.">
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="fonts/space-grotesk-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+<div id="shell">
+<header>
+ <a href="./" class="brand" aria-label="Umang Vijay home"><img src="mark.svg" width="43" height="36" alt="">Portfolio <sup>’26</sup></a>
+ <nav aria-label="Portfolio shortcuts">
+  <button id="sound" aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Sound <b>off</b></button>
+  <button id="card" class="pill dark" data-open="contact"><svg width="20" height="18" viewBox="0 0 22 18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1" y="1" width="20" height="16" rx="3"/><circle cx="7" cy="7" r="2"/><path d="M4 13q3-6 6 0M13 6h5m-5 4h4"/></svg>Contact card</button>
+ </nav>
+</header>
+<main>
+ <section class="intro" aria-label="Introduction">
+   <div class="eyebrow"><i></i>Independent developer</div>
+   <h1 aria-label="Umang Vijay"><span id="first">Umang</span><span id="last">Vijay.</span></h1>
+   <p class="role">AI / ML Engineer<span class="cursor"></span></p>
+   <p class="pitch">I build tools to guide AI agents and test how well they find answers.</p>
+   <div class="heroactions"><button class="pill dark" data-open="work">View projects <span>↗</span></button><button class="personal" data-open="about">About me</button></div>
+ </section>
+ <section class="instrument" aria-label="Interactive portfolio console">
+  <div class="rig">
+   <div class="cast"></div>
+   <div id="synth">
+    <div class="side"></div>
+    <div class="case">
+     <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
+     <div class="label"><strong><img src="./mark.svg" alt=""> UV–01</strong><span>Portfolio synthesizer</span><i></i><div class="grill"></div></div>
+     <div class="bezel">
+      <button id="display" aria-label="Open selected section">
+       <canvas id="trace" width="720" height="450" aria-hidden="true"></canvas>
+       <span class="screeninfo"><span id="chan">CH.01</span><span class="levels">▂▄▆</span></span>
+       <span class="screentext"><span id="selection" aria-live="polite">Projects</span><span>↗</span></span>
+      </button>
+     </div>
+     <div class="panel">
+       <div class="upper"><span class="dialcaption">Tuning</span><div class="ticks"></div>
+       <div id="knob" tabindex="0" role="slider" aria-label="Select a portfolio section" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" aria-valuetext="Projects"><i></i></div></div>
+       <div class="arrows"><button id="prev" aria-label="Previous section">◀</button><button id="next" aria-label="Next section">▶</button></div>
+       <button id="go" aria-label="Enter section">Enter <span>↵</span></button>
+     </div>
+     <div class="keyset" role="group" aria-label="Open a portfolio section">
+      <button data-open="work"><small>01</small>Projects</button><button data-open="lab"><small>02</small>Lab</button><button data-open="about"><small>03</small>About</button><button data-open="skills"><small>04</small>Skills</button><button data-open="contact"><small>05</small>Contact</button>
+     </div>
+     <div class="bottom"><div class="vents"></div><span>Umang Vijay</span><div class="barcode"></div></div>
+    </div>
+   </div>
+   <div class="hint" aria-hidden="true">Turn me!<svg viewBox="0 0 68 68"><path d="M57 6Q69 110 -85 132m19-21L-86 132l29 10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.2"/></svg></div>
+  </div>
+ </section>
+</main>
+<footer><div class="shortcuts"><span><kbd>←</kbd><kbd>→</kbd> Browse</span><span><kbd>↵</kbd> Select</span><span><kbd>esc</kbd> Back</span></div><a href="https://github.com/umangvijay" class="github">GitHub ↗</a><div class="clock"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.35"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="4" ry="8.5"/><path d="M1.5 10h17"/></svg> Jaipur, India <time id="time"></time></div></footer>
+</div>
+<dialog id="page" aria-labelledby="pageTitle">
+ <div class="inside"><div class="toolbar"><button id="back" class="pill dark">← &nbsp; Back to console</button><span id="issue"></span></div>
+ <div id="content"></div>
+ <div class="pager"><button id="prior"></button><button id="after"></button></div></div>
+</dialog>
+<noscript>Visit <a href="https://github.com/umangvijay">my GitHub</a> or <a href="https://www.linkedin.com/in/umangvijay/">contact me on LinkedIn</a>. Interactive controls require JavaScript.</noscript>
+<script src="app.js" defer></script>
+</body></html>

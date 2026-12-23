@@ -31,7 +31,7 @@
   <a href="https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon"><img src="./assets/sarthi.svg" width="382" alt="Code Sarthi · Learn Python in English and Hinglish"></a>
 </p>
 
-<p align="center"><strong><a href="https://umangvijay.github.io/ml-Projects/showcase/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/umangvijay/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://devpost.com/umangvijay35">Devpost</a></strong></p>
+<p align="center"><strong><a href="https://umangvijay.github.io/umangvijay/portfolio/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/umangvijay/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://devpost.com/umangvijay35">Devpost</a></strong></p>
 
 <details>
 <summary>Five Google Cloud and Microsoft certifications</summary>
