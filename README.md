@@ -69,15 +69,19 @@
   <a href="https://umang-vijay-gallery.vercel.app/github/#languages"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/languages.svg" width="382" alt="Most used languages by bytes of code in my public repositories, excluding forks and this profile"></a>
 </p>
 
-<a href="https://umang-vijay-gallery.vercel.app/github/#activity"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/compact.svg"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/calendar.svg" width="100%" alt="GitHub contribution history, total contributions and active days."></picture></a>
-
-<p align="center"><a href="https://umang-vijay-gallery.vercel.app/github/#activity">3D contributions ↗</a> &nbsp; · &nbsp; <a href="https://umang-vijay-gallery.vercel.app/github/#languages">Languages ↗</a> &nbsp; · &nbsp; <a href="https://umang-vijay-gallery.vercel.app/github/#portrait">Animated avatar ↗</a></p>
-
 <img src="./assets/work.svg" width="344" alt="Projects">
 
 <p align="center">
-  <a href="https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost"><img src="./assets/sandtable-3d.gif" width="382" alt="SANDTABLE · Schedule dependent tasks and connect agents to tools with MCP"></a>
-  <a href="https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU"><img src="./assets/astraea-3d.gif" width="382" alt="ASTRAEA · Inspect, approve and resume agent workflows"></a>
+  <a href="https://sandtable-umang.vercel.app/"><img src="./assets/sandtable-3d.gif" width="382" alt="Open Sandtable on Vercel"></a>
+  <a href="https://astraea-umang.vercel.app/"><img src="./assets/astraea-3d.gif" width="382" alt="Open Astraea on Vercel"></a>
+</p>
+
+<p align="center">
+  <strong><a href="https://sandtable-umang.vercel.app/">Launch Sandtable on Vercel ↗</a></strong> · <a href="https://github.com/umangvijay/SANDTABLE-Formally-AgentOS-Google-Devpost">Source</a><br>
+  <strong><a href="https://astraea-umang.vercel.app/">Launch Astraea on Vercel ↗</a></strong> · <a href="https://github.com/umangvijay/ASTRAEA-formally-PUNARVASU">Source</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/umangvijay/ml-Projects/tree/main/tools/retrieval-check"><img src="./assets/retrieval.svg" width="382" alt="Retrieval Check · Compare search rankings offline with Python and SQLite"></a>
   <a href="https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon"><img src="./assets/sarthi.svg" width="382" alt="Code Sarthi · Learn Python in English and Hinglish"></a>
 </p>
@@ -87,7 +91,7 @@
 <details>
 <summary>More projects, demos and engineering notes</summary>
 
-[Open SANDTABLE](https://sandtable-umang.vercel.app/) · [Open ASTRAEA](https://astraea-umang.vercel.app/) · [Trace a Python loop](https://umangvijay.github.io/ml-Projects/showcase/code-sarthi/)
+[Trace a Python loop](https://umangvijay.github.io/ml-Projects/showcase/code-sarthi/)
 
 [Explore a synthetic report](https://umangvijay.github.io/ml-Projects/showcase/ai-doctor/) · [Follow a tool retry in VeyRune](https://github.com/umangvijay/VeyRune#quick-start)
 
