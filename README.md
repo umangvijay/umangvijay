@@ -1,4 +1,6 @@
-<a href="https://umangvijay.github.io/umangvijay/#portrait"><picture><source media="(max-width: 680px)" srcset="./assets/umang-small.svg"><img src="./assets/umang.svg" width="100%" alt="Umang Vijay · AI and machine learning engineer in Jaipur, India"></picture></a>
+<a href="https://umangvijay.github.io/umangvijay/portfolio/"><picture><source media="(max-width: 680px)" srcset="./assets/umang-small.svg"><img src="./assets/umang.svg" width="100%" alt="3D portfolio of Umang Vijay · AI and machine learning engineer in Jaipur, India"></picture></a>
+
+<p align="center"><strong><a href="https://umangvijay.github.io/umangvijay/portfolio/">Enter my 3D portfolio ↗</a></strong> &nbsp; · &nbsp; <a href="https://umangvijay.github.io/umangvijay/portfolio/#projects">Walk through my projects</a> &nbsp; · &nbsp; <a href="https://umangvijay.github.io/umangvijay/portfolio/console.html#lab">Try the search lab</a></p>
 
 <picture><source media="(max-width: 680px)" srcset="./assets/about-small.svg"><img src="./assets/about.svg" width="100%" alt="I build Python tools for reviewing and resuming AI agent runs, evaluate search quality, and hold Google Cloud and Microsoft certifications."></picture>
 
@@ -20,7 +22,7 @@
 
 <a href="https://umangvijay.github.io/umangvijay/#activity"><picture><source media="(max-width: 740px)" srcset="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/compact.svg"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/calendar.svg" width="100%" alt="GitHub contribution history, current streak and longest streak in the displayed period."></picture></a>
 
-<p align="center"><a href="https://umangvijay.github.io/umangvijay/">Explore the 3D models ↗</a></p>
+<p align="center"><a href="https://umangvijay.github.io/umangvijay/">Rotate my GitHub stats, languages and activity ↗</a></p>
 
 <img src="./assets/work.svg" width="344" alt="Projects">
 
@@ -31,7 +33,7 @@
   <a href="https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon"><img src="./assets/sarthi.svg" width="382" alt="Code Sarthi · Learn Python in English and Hinglish"></a>
 </p>
 
-<p align="center"><strong><a href="https://umangvijay.github.io/umangvijay/portfolio/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/umangvijay/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://devpost.com/umangvijay35">Devpost</a></strong></p>
+<p align="center"><strong><a href="https://umangvijay.github.io/umangvijay/portfolio/">3D portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/umangvijay/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://devpost.com/umangvijay35">Devpost</a></strong></p>
 
 <details>
 <summary>Five Google Cloud and Microsoft certifications</summary>

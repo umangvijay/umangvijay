@@ -1,0 +1,10 @@
+{
+  "name": "umang-3d-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "esbuild main.mjs --bundle --minify --outfile=../docs/portfolio/world.js",
+    "portrait": "cd .. && node scene/render.mjs && node scene/header.mjs"
+  },
+  "dependencies": {"three": "0.188.0"},
+  "devDependencies": {"esbuild": "0.28.2", "sharp": "0.35.6"}
+}
