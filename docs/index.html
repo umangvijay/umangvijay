@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0e15">
+<title>Umang Vijay · GitHub in 3D</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff765d' d='M1 8L16 0L31 8V24L16 32L1 24Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+  <a class="brand" href="https://github.com/umangvijay"><svg width="32" height="34" viewBox="0 0 32 34" aria-hidden="true"><path fill="#ffac85" d="M1 9L16 1L31 9L16 17Z"/><path fill="#ff7059" d="M1 9L16 17V33L1 25Z"/><path fill="#b73b39" d="M31 9L16 17V33L31 25Z"/></svg>Umang Vijay</a>
+  <nav><a href="https://umangvijay.github.io/ml-Projects/showcase/">Portfolio ↗</a><a href="https://github.com/umangvijay">GitHub ↗</a></nav>
+</header>
+<main>
+  <div class="line"><h1>GitHub in 3D</h1><span id="when" role="status">Loading public activity…</span></div>
+  <div id="tabs" role="group" aria-label="Choose a model">
+    <button data-id="activity">Contributions</button><button data-id="stats">Stats</button><button data-id="languages">Languages</button><button data-id="portrait">Portrait</button>
+  </div>
+  <section class="stage">
+    <div id="space">
+      <canvas id="scene" tabindex="0" aria-label="3D model. Drag or use arrow keys to rotate. Use plus and minus to zoom."></canvas>
+      <div id="tip" hidden></div>
+      <div class="controls">
+        <button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button>
+        <button id="reset">Reset</button><button id="motion">Pause</button>
+      </div>
+    </div>
+    <aside><div id="kicker"></div><h2 id="headline"></h2><div id="rows"></div><p id="detail"></p></aside>
+  </section>
+  <div class="line foot"><span>Drag to rotate · Scroll to zoom · Select a shape for details</span><button id="export">Download 3D model ↓</button></div>
+  <noscript>This viewer needs JavaScript. The animated charts are also on <a href="https://github.com/umangvijay">my GitHub profile</a>.</noscript>
+</main>
+<script type="module" src="viewer.js"></script>
+</body></html>
