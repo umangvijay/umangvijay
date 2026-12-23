@@ -25,7 +25,7 @@ function badge(g,x,y,z,s){
  box(b,mint,.32,.14,0,.09,.15,.03).rotation.z=-.41
 }
 function face(head,skin){
- const hair=mat('#191522',.54),sepia=mat('#341d22'),lip=mat('#81362c'),ear=mat('#a55030')
+ const hair=mat('#191522',.54),sepia=mat('#341d22'),lip=mat('#81362c'),ear=mat('#df8863')
  // Taper the lower face toward the jaw.
  const geo=new T.SphereGeometry(1,56,48),p=geo.attributes.position
  for(let i=0;i<p.count;i++){
@@ -61,7 +61,7 @@ function face(head,skin){
  }
  ball(head,skin,0,-.118,.605,.09,.098,.094)
  cord(head,lip,[[-.173,-.296,.556],[-.076,-.345,.573],[.04,-.352,.573],[.135,-.32,.563],[.186,-.276,.556]],.019)
- ball(head,'#b65d43',.009,-.377,.558,.088,.019,.019)
+ ball(head,'#d88462',.009,-.377,.558,.088,.019,.019)
  // Short goatee and swept moustache
  for(let s of [-1,1]){
   cord(head,sepia,[[0,-.241,.603],[s*.079,-.243,.593],[s*.154,-.254,.57],[s*.203,-.282,.537]],.019)
@@ -69,6 +69,7 @@ function face(head,skin){
  }
  ball(head,hair,0,-.575,.445,.19,.079,.079)
  ball(head,hair,0,.392,-.119,.681,.537,.647)
+ ball(head,hair,0,.043,-.279,.625,.566,.371)
  const rand=random(87)
  for(let j=0;j<4;j++)for(let i=0;i<12;i++){
   const a=(i+rand()*.56)/12*PI*2,y=.405+j*.14+.07*sin(2*a+1),r=.57-j*j*.029
@@ -84,7 +85,7 @@ function face(head,skin){
 }
 export function person(parent){
  const root=group(parent),body=group(root,0,1.23,0),head=group(body,0,1.764,0)
- const skin=mat('#cd8054',.69),blue=mat('#3857d2'),dark=mat('#263ca0'),denim=mat('#232941'),sole=mat('#dddce9')
+ const skin=mat('#f4b98f',.69),blue=mat('#305ffe'),dark=mat('#263ca0'),denim=mat('#232941'),sole=mat('#dddce9')
  const eyes=face(head,skin)
  cyl(body,skin,0,1.13,0,.241,.386)
  box(body,blue,0,.583,0,1.045,1.131,.682,.29)

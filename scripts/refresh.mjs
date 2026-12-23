@@ -24,6 +24,9 @@ rect{animation:build .42s ease-out backwards;transform-box:fill-box;transform-or
 @keyframes build{from{opacity:.05;transform:scale(.25)}}
 @keyframes glow{0%,10%,100%{filter:none}5%{filter:brightness(1.65)}}
 @media(prefers-reduced-motion:reduce){rect,.wave{animation:none}}
+${['compact','calendar'].includes(name)?`
+.accent{fill:#06735f}.c1{fill:#99e8cf}.c2{fill:#4dc9b0}.c3{fill:#119881}.c4{fill:#087760}.c5{fill:#08564f}
+@media(prefers-color-scheme:dark){.accent{fill:#71f5d0}.c1{fill:#064b46}.c2{fill:#087761}.c3{fill:#109e88}.c4{fill:#40d6bc}.c5{fill:#95ffcf}}`:''}
 </style>
 ${body}
 </svg>\n`)
@@ -53,7 +56,7 @@ save('languages',382,202,'Most used languages by code bytes',b)
 function calendar(small){
   const day=new Date(d.days[0][0]).getUTCDay(),peak=Math.max(...d.days.map(r=>r[1]),1)
   const width=small?382:820,height=small?361:181
-  let s=title('streak')+label(width-3,21,d.updated.slice(0,10),13,'sub','end')
+  let s=title('activity')+label(width-3,21,d.updated.slice(0,10),13,'sub','end')
   const weeks=small?27:53,seen=[-10,-10]
   const pad=small?36:40,p=small?12.7:12
   for(let i=0;i<(small?2:1);i++){
@@ -69,17 +72,15 @@ function calendar(small){
       seen[bank]=col
     }
   }
-  let cur=0
-  for(let i=d.days.length-1-(d.days.at(-1)[1]?0:1);i>=0&&d.days[i][1];i--)cur++
-  const data=[['total',d.total],['current',cur],['longest',d.best]]
+  const data=[['contributions',d.total],['active days',d.active]]
   for(let [i,[k,v]] of data.entries()){
-    const x=small?6+i*129:705,y=small?300:57+i*40
-    s+=label(x,y,v+(i?' day'+(v===1?'':'s'):''),16,i?'bold':'accent')+label(x,y+16,k,12,'sub')
+    const x=small?6+i*188:705,y=small?300:71+i*48
+    s+=label(x,y,v,18,i?'bold':'accent')+label(x,y+17,k,12,'sub')
   }
   s+=label(3,height-7,d.days[0][0]+' — '+d.days.at(-1)[0],12,'sub')
   for(let i=0;i<=5;i++)s+=cell(width-103+i*12,height-17,10,10,i)
   s+=label(width-110,height-7,'less',11,'sub','end')+label(width-29,height-7,'more',11,'sub')
-  save(small?'compact':'calendar',width,height,d.total+' contributions, '+cur+' day current streak, '+d.best+' days longest in this period',s)
+  save(small?'compact':'calendar',width,height,d.total+' contributions on '+d.active+' active days',s)
 }
 calendar(false)
 calendar(true)

@@ -40,10 +40,7 @@ export function collect(){
   assert(days.length>=364 && days.length<=371)
   const total=days.reduce((n,[,v])=>n+v,0)
   assert.equal(total,calendar.totalContributions)
-  let active=0, best=0, streak=0
-  for(const [,v] of days){
-    if(v){active++;streak++;best=Math.max(best,streak)} else streak=0
-  }
+  const active=days.filter(([,v])=>v>0).length
   const sizes=new Map()
   let bytes=0,stars=0,forks=0
   for(const repo of repos){
@@ -60,7 +57,7 @@ export function collect(){
   const other=bytes-languages.reduce((s,[,n])=>s+n,0)
   if(other>0)languages.push(['Other',other])
   return {
-    updated:new Date().toISOString().slice(0,16)+'Z',total,active,best,
+    updated:new Date().toISOString().slice(0,16)+'Z',total,active,
     repos:repos.length,stars,forks,followers:profile.followers.totalCount,
     languages,bytes,days
   }

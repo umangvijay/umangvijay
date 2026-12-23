@@ -64,7 +64,7 @@ function setup(id){
       const c=n?['#c74c42','#ff7151','#ff9c64','#ffe099'][Math.min(3,Math.floor(4*ratio))]:'#37465f'
       box(x,0,z,.88,h,small?.88:1.39,c,niceDate(date)+' · '+n+' contribution'+(n===1?'':'s'),i)
     })
-    info('Contribution history',d.total.toLocaleString()+' contributions',[['Active days',d.active],['Best streak',d.best+' days'],['Busiest day',niceDate(peak[0])],['Peak activity',peak[1]]],
+    info('Contribution history',d.total.toLocaleString()+' contributions',[['Active days',d.active],['Busiest day',niceDate(peak[0])],['Peak activity',peak[1]]],
       niceDate(d.days[0][0])+' – '+niceDate(d.days.at(-1)[0])+'. Each block is a day. Height uses a logarithmic scale so smaller contributions stay visible.')
   }else if(mode==='stats'){
     const rows=[['Public repositories',d.repos],['Stars received',d.stars],['Forks received',d.forks],['Followers',d.followers]]
