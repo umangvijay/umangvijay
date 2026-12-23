@@ -8,140 +8,78 @@ mkdirSync(dest,{recursive:true})
 const write=(f,s)=>writeFileSync(join(dest,f),s)
 write('profile.json',JSON.stringify(d)+'\n')
 console.log('Published data:',d.updated,d.repos,'repositories,',d.total,'contributions,',d.active,'active days')
-const colors=['#ff765d','#ffd48a','#5ed9bc','#68b7ff','#b69bff','#8996ad']
-const num=x=>Math.round(100*x)/100
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
-const label=(x,y,s,n=14,c='#e9edf6',b=500,align='start',mono=false)=>
-  `<text x="${num(x)}" y="${num(y)}" fill="${c}" font-size="${n}" font-weight="${b}" text-anchor="${align}"${mono?' font-family="Menlo,Consolas,monospace"':''}>${esc(s)}</text>`
-const muted='#b0bbce', ink='#fff6ec'
-const rect=(x,y,w,h,c,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" rx="${r}"/>`
-const poly=(points,fill,more='')=>`<polygon fill="${fill}" points="${points.map(p=>p.map(num).join(',')).join(' ')}" ${more}/>`
-const shade=(c,s)=>'#'+c.slice(1).match(/../g).map(k=>Math.min(255,Math.round(parseInt(k,16)*s)).toString(16).padStart(2,'0')).join('')
-function save(file,w,h,title,desc,body){
-  const out=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-labelledby="t d">
-<title id="t">${esc(title)}</title><desc id="d">${esc(desc)}</desc>
-<defs>
-<linearGradient id="sky" x2=".86" y2="1"><stop stop-color="#1c202e"/><stop offset=".6" stop-color="#111722"/><stop offset="1" stop-color="#10141e"/></linearGradient>
-<radialGradient id="haze"><stop stop-color="#f06545" stop-opacity=".19"/><stop offset="1" stop-color="#fe7655" stop-opacity="0"/></radialGradient>
-</defs>
+const label=(x,y,t,n=14,cl='',align='start')=>`<text x="${x}" y="${y}" class="${cl}" font-size="${n}" text-anchor="${align}">${esc(t)}</text>`
+const cell=(x,y,w,h,i=3,delay=0,extra='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="1" class="c${i} ${extra}" style="animation-delay:${delay}ms,${delay*3}ms"/>`
+const title=t=>cell(3,11,10,10,4)+label(25,23,t,20,'bold')
+function save(name,w,h,desc,body){
+  assert(!/NaN|undefined|Infinity/.test(body))
+  write(name+'.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img">
+<title>${esc(desc)}</title>
 <style>
-text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
-text[font-family]{font-family:Menlo,Consolas,monospace}
-.rise{transform-box:fill-box;transform-origin:center bottom;animation:rise .85s cubic-bezier(.22,.88,.3,1.2) backwards}
-.spark{animation:shine 8s ease-in-out infinite}
-.wedge{animation:lift 6s ease-in-out infinite}
-@keyframes rise{from{transform:scaleY(.16)}}
-@keyframes shine{0%,13%,100%{opacity:0}6%{opacity:.7}}
-@keyframes lift{0%,15%,100%{transform:translateY(0)}7%{transform:translateY(-4px)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.spark{opacity:0}}
+text{font-family:ui-monospace,Menlo,Consolas,monospace;fill:#20242b}.bold{font-weight:700}.sub{fill:#535e6c}.accent{fill:#c03524;font-weight:bold}
+.c0{fill:#ebecef}.c1{fill:#ffbfac}.c2{fill:#fa806b}.c3{fill:#d84332}.c4{fill:#aa211b}.c5{fill:#741619}.c6{fill:#949baa}
+@media(prefers-color-scheme:dark){text{fill:#edf1f5}.sub{fill:#a3acb8}.accent{fill:#ff6b57}.c0{fill:#292d33}.c1{fill:#682123}.c2{fill:#aa2b24}.c3{fill:#d53a2d}.c4{fill:#fa4c38}.c5{fill:#ff9783}.c6{fill:#89919d}}
+rect{animation:build .42s ease-out backwards;transform-box:fill-box;transform-origin:center}.wave{animation:build .45s ease-out backwards,glow 8s ease-in-out infinite}
+@keyframes build{from{opacity:.05;transform:scale(.25)}}
+@keyframes glow{0%,10%,100%{filter:none}5%{filter:brightness(1.65)}}
+@media(prefers-reduced-motion:reduce){rect,.wave{animation:none}}
 </style>
-<rect x=".6" y=".6" width="${w-1.2}" height="${h-1.2}" fill="url(#sky)" stroke="#343c4a" rx="13"/>
 ${body}
-</svg>\n`
-  assert(!/NaN|undefined|Infinity/.test(out))
-  write(file+'.svg',out)
+</svg>\n`)
 }
-function block(x,y,u,v,h,color,delay,lit=true){
-  const base=[[x,y],[x+u[0],y+u[1]],[x+u[0]+v[0],y+u[1]+v[1]],[x+v[0],y+v[1]]]
-  const top=base.map(([a,b])=>[a,b-h])
-  let str=poly([base[2],base[3],top[3],top[2]],shade(color,.68))+
-      poly([base[1],base[2],top[2],top[1]],shade(color,.43))+poly(top,color)
-  if(!lit)str+=poly(top,"#708ba9",`opacity="0" class="spark" style="animation-delay:${delay*3}ms"`)
-  if(lit)str+=poly(top,'#fff4db',`opacity="0" class="spark" style="animation-delay:${delay*3}ms"`)
-  return `<g class="rise" style="animation-delay:${delay}ms">${str}</g>\n`
+const stats=[['contribs',d.total],['active',d.active],['repos',d.repos],['stars',d.stars],['forks',d.forks]]
+let a=title('stats')
+const limit=Math.log1p(Math.max(...stats.map(r=>r[1]),1))
+for(let [i,[key,v]] of stats.entries()){
+  const x=37+i*77,n=Math.round(11*Math.log1p(v)/limit)
+  for(let j=0;j<n;j++)a+=cell(x-21,156-j*9,42,7,j%3===1?4:3,j*69+i*85,'wave')
+  a+=label(x,148-n*9,v,15,'bold','middle')+label(x,186,key,13,'sub','middle')
 }
-function stats(){
-  const fields=[['Repos',d.repos],['Stars',d.stars],['Forks',d.forks],['Followers',d.followers]]
-  let s=label(19,30,'GitHub stats',20,ink,700)+label(362,29,'PUBLIC',11,muted,600,'end',true)
-  const max=Math.log2(1+Math.max(1,...fields.map(f=>f[1])))
-  for(const [i,[name,value]] of fields.entries()){
-    const x=54+91*i, h=85*Math.log2(1+value)/max
-    s+=`<ellipse cx="${x}" cy="152" rx="47" ry="29" fill="url(#haze)"/>`
-    s+=block(x-7,138,[30,9],[-16,12],h+4,colors[i],i*175)
-    s+=label(x,188,value,24,ink,700,'middle')+label(x,209,name,14,muted,500,'middle')
-  }
-  save('stats',382,226,'GitHub stats',fields.map(f=>f.join(' ')).join(', '),s)
+save('stats',382,202,stats.map(r=>r.join(' ')).join(', '),a)
+const languages=d.languages
+let b=title('languages')
+const shades=[4,2,5,1,3,6]
+for(let i=0;i<100;i++){
+  let t=(i+.5)*d.bytes/100,idx=0
+  while(idx<languages.length-1&&t>languages[idx][1])t-=languages[idx++][1]
+  b+=cell(3+(i%10)*14,47+Math.floor(i/10)*14,12,12,shades[idx],12*i,'wave')
 }
-function languages(){
-  let s=label(19,30,'Most used languages',20,ink,700)+label(362,29,'BYTES',11,muted,600,'end',true)
-  const x=90,y=125,r=72
-  const pt=(a,r,z=0)=>[x+Math.cos(a)*r,y+Math.sin(a)*r*.67+z]
-  function arc(a,b,r,z=0){
-    const n=Math.ceil(Math.abs(a-b)*32)
-    return Array.from({length:n+1},(_,i)=>pt(a+(b-a)*i/n,r,z))
-  }
-  const labels=[]
-  let angle=-.76, wedges=[]
-  for(const [i,[name,value]] of d.languages.entries()){
-    const share=value/d.bytes, end=angle+2*Math.PI*share, c=colors[i]
-    const gap=Math.min(.014,share*1.2)
-    const a=angle+gap,b=end-gap, mid=(a+b)/2
-    let body=''
-    for(const [radius,front] of [[39,false],[r,true]]){
-      for(let k=-1;k<2;k++){
-        const start=Math.max(a,Math.PI*(k*2+(front?0:1)))
-        const stop=Math.min(b,Math.PI*(k*2+(front?1:2)))
-        if(start<stop)body+=poly([...arc(start,stop,radius),...arc(stop,start,radius,18)],shade(c,front?.61:.4))
-      }
-    }
-    for(const e of [a,b])body+=poly([pt(e,r),pt(e,r,18),pt(e,39,18),pt(e,39)],shade(c,.49))
-    body+=poly([...arc(a,b,r),...arc(b,a,39)],c)
-    const dx=num(5*Math.cos(mid)),dy=num(3*Math.sin(mid))
-    wedges.push([dy,`<g transform="translate(${dx} ${dy})"><g class="wedge" style="animation-delay:${i*550}ms">${body}</g></g>`])
-    angle=end
-    const pct=(100*share).toFixed(1)+'%',ly=64+i*27
-    labels.push(name+' '+pct)
-    s+=rect(177,ly-9,9,9,c,2)+label(194,ly,name,13.2,ink,500)+label(366,ly,pct,13.4,muted,550,'end',true)
-  }
-  s+=wedges.sort((a,b)=>a[0]-b[0]).map(f=>f[1]).join('')
-  save('languages',382,226,'Most used languages',labels.join(', ')+' by GitHub language bytes across original public code repositories.',s)
+for(const [i,[k,v]] of languages.entries()){
+  const y=56+25*i
+  b+=cell(158,y-10,10,10,shades[i])+label(176,y,k,13.4)+label(380,y,(100*v/d.bytes).toFixed(1)+'%',13.2,'sub','end')
 }
-function calendar(compact){
-  const w=compact?390:820, h=compact?480:340
-  const first=new Date(d.days[0][0]).getUTCDay()
-  const slots=d.days.map(([date,n],i)=>({date,n,row:(i+first)%7,col:Math.floor((i+first)/7)}))
-  const peak=Math.max(...d.days.map(a=>a[1]),1)
-  const from=d.days[0][0],to=d.days.at(-1)[0]
-  let s=label(20,31,'Contribution graph',compact?18:21,ink,700)
-  const stamp=d.updated.replace('T',' ').replace('Z',' UTC')
-  s+=label(w-18,30,compact?stamp.slice(0,10):stamp,compact?11:13,muted,500,'end',true)
-  const info=[[d.total,'contributions'],[d.active,'active days'],[d.best,'best streak (days)']]
-  for(let i=0;i<3;i++){
-    const x=20+i*(compact?117:200)
-    s+=label(x,compact?66:67,info[i][0],compact?23:26,colors[0],700)
-    s+=label(x,compact?84:87,info[i][1],compact?12:14,muted)
+save('languages',382,202,'Most used languages by code bytes',b)
+function calendar(small){
+  const day=new Date(d.days[0][0]).getUTCDay(),peak=Math.max(...d.days.map(r=>r[1]),1)
+  const width=small?382:820,height=small?361:181
+  let s=title('streak')+label(width-3,21,d.updated.slice(0,10),13,'sub','end')
+  const weeks=small?27:53,seen=[-10,-10]
+  const pad=small?36:40,p=small?12.7:12
+  for(let i=0;i<(small?2:1);i++){
+    for(let [k,name] of ['Mon','Wed','Fri'].entries())s+=label(2,76+2*k*p+i*121,name,12,'sub')
   }
-  const steps=compact?2:1,months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
-  for(let k=0;k<steps;k++){
-    const slice=slots.filter(v=>!compact||Math.floor(v.col/27)===k)
-    const pitch=compact?11.63:13.47,skew=compact?6.2:8.8
-    const dy=compact?7.6:9.6,tilt=compact?.75:.73
-    const top=compact?174+k*176:186
-    const at=(col,row)=>[compact?59+col*pitch-row*skew:83+col*pitch-row*skew,top+col*tilt+row*dy]
-    for(const v of slice){
-      const j=v.col-27*k,[x,y]=at(j,v.row)
-      const t=Math.log1p(v.n)/Math.log1p(peak), z=v.n?8+(compact?48:73)*t:2.4
-      const color=v.n?['#b64e4b','#ec6249','#ff915c','#ffd39a'][Math.min(3,Math.floor(t*4))]:'#354056'
-      if(v.n===peak)s+=`<ellipse cx="${num(x)}" cy="${num(y-z*.72)}" rx="43" ry="41" fill="url(#haze)"/>`
-      s+=block(x,y,[pitch*.88,tilt*.88],[-skew*.84,dy*.84],z,color,22*j+16*v.row,v.n>0)
-    }
-    let last=-9
-    for(const v of slice){
-      const j=v.col-k*27
-      if(v.date.endsWith('-01') && j-last>=3 && j<(compact?26:53)){
-        const [x,y]=at(j,7)
-        s+=label(x,y+18,months[Number(v.date.slice(5,7))-1],compact?11:13,muted,500,'start',true)
-        last=j
-      }
+  for(let [i,[date,n]] of d.days.entries()){
+    const j=day+i,c=Math.floor(j/7),r=j%7,bank=Math.floor(c/weeks),col=c%weeks
+    const x=pad+col*p,y=55+bank*121
+    let level=n?Math.min(5,1+Math.floor(5*Math.log1p(n)/Math.log1p(peak))):0
+    s+=cell(x,y+p*r,p-2,p-2,level,c*24+r*23,n?'wave':'')
+    if(date.endsWith('-01')&&col-seen[bank]>=3&&col<weeks-1){
+      s+=label(x,y-7,new Date(date).toLocaleDateString('en-US',{month:'short',timeZone:'UTC'}),12,'sub')
+      seen[bank]=col
     }
   }
-  s+=label(20,h-16,from+'  —  '+to,compact?11:13,muted,500,'start',true)
-  s+=label(w-135,h-16,'Less',12,muted,'500','end')
-  ;['#354056','#b64e4b','#ec6249','#ff915c','#ffd39a'].forEach((c,i)=>{s+=rect(w-128+15*i,h-26,11,11,c,2)})
-  s+=label(w-49,h-16,'More',12,muted)
-  save(compact?'compact':'calendar',w,h,'Daily contributions',info.map(f=>f.join(' ')).join(', ')+'. Logarithmic column heights, '+from+' to '+to,s)
+  let cur=0
+  for(let i=d.days.length-1-(d.days.at(-1)[1]?0:1);i>=0&&d.days[i][1];i--)cur++
+  const data=[['total',d.total],['current',cur],['longest',d.best]]
+  for(let [i,[k,v]] of data.entries()){
+    const x=small?6+i*129:705,y=small?300:57+i*40
+    s+=label(x,y,v+(i?' day'+(v===1?'':'s'):''),16,i?'bold':'accent')+label(x,y+16,k,12,'sub')
+  }
+  s+=label(3,height-7,d.days[0][0]+' — '+d.days.at(-1)[0],12,'sub')
+  for(let i=0;i<=5;i++)s+=cell(width-103+i*12,height-17,10,10,i)
+  s+=label(width-110,height-7,'less',11,'sub','end')+label(width-29,height-7,'more',11,'sub')
+  save(small?'compact':'calendar',width,height,d.total+' contributions, '+cur+' day current streak, '+d.best+' days longest in this period',s)
 }
-stats()
-languages()
 calendar(false)
 calendar(true)
