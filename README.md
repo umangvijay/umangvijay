@@ -1,6 +1,6 @@
 <a href="https://umang-vijay-gallery.vercel.app/github/#studio"><img src="./assets/umang-studio-3d.gif" width="100%" alt="Umang Vijay · AI and ML engineer. Open the interactive 3D studio to explore my GitHub activity, languages and projects."></a>
 
-<p align="center"><strong><a href="https://umang-vijay-gallery.vercel.app/">Enter my 3D portfolio ↗</a></strong> &nbsp; · &nbsp; <a href="https://umang-vijay-gallery.vercel.app/github/#activity">Contribution map ↗</a> &nbsp; · &nbsp; <a href="https://umang-vijay-3d.vercel.app/">Developer studio ↗</a> &nbsp; · &nbsp; <a href="https://umang-vijay-island.vercel.app/">Island journey ↗</a></p>
+<a href="https://umang-vijay-gallery.vercel.app/"><img src="./assets/flight-deck.png" width="100%" alt="Explore my 3D portfolio. Fly between 27 projects, visit my studio or explore the island."></a>
 
 <picture><source media="(max-width: 680px)" srcset="./assets/about-small.svg"><img src="./assets/about.svg" width="100%" alt="I build Python tools for reviewing and resuming AI agent runs, evaluate search quality, and hold Google Cloud and Microsoft certifications."></picture>
 
@@ -86,7 +86,7 @@
   <a href="https://github.com/umangvijay/Code-Sarthi-Ai-For-Bharat-Hackathon"><img src="./assets/sarthi.svg" width="382" alt="Code Sarthi · Learn Python in English and Hinglish"></a>
 </p>
 
-<p align="center"><strong><a href="https://sandtable-umang.vercel.app/">Try SANDTABLE ↗</a> &nbsp; · &nbsp; <a href="https://astraea-umang.vercel.app/">Try ASTRAEA ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/umangvijay/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://devpost.com/umangvijay35">Devpost</a></strong></p>
+<p align="center"><strong><a href="https://www.linkedin.com/in/umangvijay/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://devpost.com/umangvijay35">Devpost</a></strong></p>
 
 <details>
 <summary>More projects, demos and engineering notes</summary>
@@ -95,9 +95,9 @@
 
 [Explore a synthetic report](https://umangvijay.github.io/ml-Projects/showcase/ai-doctor/) · [Follow a tool retry in VeyRune](https://github.com/umangvijay/VeyRune#quick-start)
 
-[Try the retrieval lab](https://umang-vijay-3d.vercel.app/lab.html) · [Read the scoring code](https://github.com/umangvijay/ml-Projects/blob/main/tools/retrieval-check/retrieval_check.py)
+[Try the retrieval lab](https://umang-vijay-gallery.vercel.app/lab.html) · [Read the scoring code](https://github.com/umangvijay/ml-Projects/blob/main/tools/retrieval-check/retrieval_check.py)
 
-<a href="https://umang-vijay-3d.vercel.app/lab.html"><picture><source media="(max-width: 740px)" srcset="./assets/ranking-mobile.svg"><img src="./assets/ranking.svg" width="100%" alt="Replacing a duplicate hit doubles recall in this example."></picture></a>
+<a href="https://umang-vijay-gallery.vercel.app/lab.html"><picture><source media="(max-width: 740px)" srcset="./assets/ranking-mobile.svg"><img src="./assets/ranking.svg" width="100%" alt="Replacing a duplicate hit doubles recall in this example."></picture></a>
 
 <sub>GitHub stats refresh every six hours. Languages are ranked by bytes across my public repositories, excluding forks and this profile. Active counts days with at least one contribution. The bars use a logarithmic scale.</sub>
 
