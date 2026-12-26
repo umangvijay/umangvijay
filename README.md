@@ -1,6 +1,6 @@
-<a href="https://umang-vijay-gallery.vercel.app/github/#studio"><img src="./assets/umang-studio-3d.gif" width="100%" alt="Umang Vijay · AI and ML engineer. Open the interactive 3D studio to explore my GitHub activity, languages and projects."></a>
+<a href="https://umang-vijay-orbits.vercel.app/"><img src="https://umang-vijay-orbits.vercel.app/cover.png" width="100%" alt="Umang Vijay · AI/ML engineer · Open Orbits to explore my five interactive projects"></a>
 
-<a href="https://umang-vijay-gallery.vercel.app/"><img src="./assets/flight-deck.png" width="100%" alt="Explore my 3D portfolio. Fly between 27 projects, visit my studio or explore the island."></a>
+<p align="center"><strong><a href="https://umang-vijay-orbits.vercel.app/">Explore Orbits ↗</a></strong> &nbsp; · &nbsp; <a href="https://umang-vijay-orbits.vercel.app/#games">Fly the ship</a> &nbsp; · &nbsp; <a href="https://umang-vijay-orbits.vercel.app/flight/resume.html">Résumé</a> &nbsp; · &nbsp; <a href="https://umang-vijay-orbits.vercel.app/#contact">Contact me</a></p>
 
 <picture><source media="(max-width: 680px)" srcset="./assets/about-small.svg"><img src="./assets/about.svg" width="100%" alt="I build Python tools for reviewing and resuming AI agent runs, evaluate search quality, and hold Google Cloud and Microsoft certifications."></picture>
 
@@ -65,8 +65,8 @@
 <p align="center"><sub><a href="https://learn.microsoft.com/en-us/users/umangvijay-3877/credentials/certifications?tab=credentials-tab">Microsoft Learn credentials</a> · Individual records may require sign-in.</sub></p>
 
 <p align="center">
-  <a href="https://umang-vijay-gallery.vercel.app/github/#stats"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/stats.svg" width="382" alt="GitHub stats for public repositories, stars, forks and followers"></a>
-  <a href="https://umang-vijay-gallery.vercel.app/github/#languages"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/languages.svg" width="382" alt="Most used languages by bytes of code in my public repositories, excluding forks and this profile"></a>
+  <a href="https://github.com/umangvijay?tab=repositories"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/stats.svg" width="382" alt="GitHub stats for public repositories, stars, forks and followers"></a>
+  <a href="https://github.com/umangvijay?tab=repositories"><img src="https://raw.githubusercontent.com/umangvijay/umangvijay/profile-data/languages.svg" width="382" alt="Most used languages by bytes of code in my public repositories, excluding forks and this profile"></a>
 </p>
 
 <img src="./assets/work.svg" width="344" alt="Projects">
