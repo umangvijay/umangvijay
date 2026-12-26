@@ -1,6 +1,6 @@
 <a href="https://umang-vijay-orbits.vercel.app/"><img src="https://umang-vijay-orbits.vercel.app/cover.png" width="100%" alt="Umang Vijay · AI/ML engineer · Open Orbits to explore my five interactive projects"></a>
 
-<p align="center"><strong><a href="https://umang-vijay-orbits.vercel.app/">Explore Orbits ↗</a></strong> &nbsp; · &nbsp; <a href="https://umang-vijay-orbits.vercel.app/voyage/">Fly the ship ↗</a> &nbsp; · &nbsp; <a href="https://umang-vijay-orbits.vercel.app/flight/resume.html">Résumé</a> &nbsp; · &nbsp; <a href="https://umang-vijay-orbits.vercel.app/#contact">Contact me</a></p>
+<p align="center"><strong><a href="https://umang-vijay-orbits.vercel.app/">Explore Orbits ↗</a></strong> &nbsp; · &nbsp; <a href="https://umang-vijay-orbits.vercel.app/voyage/">Fly the ship ↗</a> &nbsp; · &nbsp; <a href="https://umang-vijay-orbits.vercel.app/flight/resume.html">Résumé</a> &nbsp; · &nbsp; <a href="https://umang-vijay-orbits.vercel.app/#contact">Contact me</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/umangvijay/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://devpost.com/umangvijay35">Devpost</a></p>
 
 <picture><source media="(max-width: 680px)" srcset="./assets/about-small.svg"><img src="./assets/about.svg" width="100%" alt="I build Python tools for reviewing and resuming AI agent runs, evaluate search quality, and hold Google Cloud and Microsoft certifications."></picture>
 
